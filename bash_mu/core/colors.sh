@@ -1,0 +1,16 @@
+#!/bin/bash
+# تعريف الألوان والأيقونات (قابلة للتجاوز عبر البيئة)
+RED="${DLS_COLOR_RED:-\033[31m}"
+GREEN="${DLS_COLOR_GREEN:-\033[32m}"
+YELLOW="${DLS_COLOR_YELLOW:-\033[33m}"
+BLUE="${DLS_COLOR_BLUE:-\033[34m}"
+CYAN="${DLS_COLOR_CYAN:-\033[36m}"
+RESET="\033[0m"
+
+ICON_DIR="${DLS_ICON_DIR:-📁}"
+ICON_LINK="${DLS_ICON_LINK:-🔗}"
+ICON_EXE="${DLS_ICON_EXE:-⚡}"
+ICON_ARCHIVE="${DLS_ICON_ARCHIVE:-📦}"
+ICON_MEDIA="${DLS_ICON_MEDIA:-🖼️}"
+ICON_FILE="${DLS_ICON_FILE:-📄}"
+ICON_OTHER="${DLS_ICON_OTHER:-❓}"
